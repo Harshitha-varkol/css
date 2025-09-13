@@ -1,0 +1,23 @@
+table{
+    border:1px solid;
+    height: 600px;
+    width:900px;
+}
+table tr{
+    border:2px solid;
+    height:100px;
+    width:100px;
+
+}
+table td{
+    border:2px solid;
+    height:100px;
+    width:100px
+}
+
+table tr:nth-child(even){
+    background-color: black;
+}
+table tr:nth-child(odd){
+    background-color: white;
+}
